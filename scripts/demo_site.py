@@ -19,6 +19,8 @@ Without settings it uses the Bench beside this repository. The Docker container 
     LED_REDIS                                 host:port of a running Redis; without it a private one is started
     LED_WEB_HOST                              address the web server listens on
     LED_DEMO_PASSWORD                         one password for every demo account; without it they are random
+    LED_DEMO_TODAY                            a fixed day YYYY-MM-DD for the demo, set before `create`: the data and the site tests then
+                                              do not depend on the day they run. CI uses it; without it the demo follows the real date
 """
 import glob
 import json
@@ -30,6 +32,7 @@ import socket
 import subprocess
 import sys
 import time
+from datetime import datetime
 from pathlib import Path
 
 import pymysql
@@ -43,6 +46,7 @@ REDIS_PORT, WEB_PORT = 16511, 18511
 REDIS, WEB_HOST = os.environ.get("LED_REDIS") or f"127.0.0.1:{REDIS_PORT}", os.environ.get("LED_WEB_HOST") or "127.0.0.1"
 PYTHON = BENCH / "env/bin/python"
 ENV = {**os.environ, "PYTHONPATH": str(ROOT / "custom_apps/led_planning")}
+DEMO_DAY = os.environ.get("LED_DEMO_TODAY")
 
 
 def private(path, value):
@@ -67,7 +71,29 @@ def database_server():
     return pymysql.connect(host=host, port=port, user="root", password=str(password))
 
 
+def clock():
+    """Python that sets the clock of a new process to LED_DEMO_TODAY, or nothing without it.
+
+    The clock reads 10:00 of that day, Vietnam time, when the site is created and then runs on normally. Every process counts from the
+    same moment, kept in the runtime folder, so documents made one after the other keep their order. ERPNext and the app take the
+    date from Python, not from MariaDB, which keeps the real time.
+    """
+    if not DEMO_DAY:
+        return ""
+    anchor = RUNTIME / "clock.json"
+    if not anchor.exists():
+        private(anchor, {"day": DEMO_DAY, "since": time.time()})
+    since = json.loads(anchor.read_text())
+    if since["day"] != DEMO_DAY:
+        raise SystemExit(f"This demo site was made for {since['day']}. Use that day, or `reset --yes`.")
+    start = datetime.fromisoformat(f"{DEMO_DAY}T03:00:00+00:00").timestamp() + time.time() - since["since"]
+    return f"import datetime, freezegun\nfreezegun.freeze_time(datetime.datetime.fromtimestamp({start!r}, datetime.UTC), tick=True).start()\n"
+
+
 def frappe_command(*args):
+    if DEMO_DAY:
+        code = f"{clock()}import runpy, sys\nsys.argv = ['bench_helper', 'frappe', *{list(args)!r}]\nrunpy.run_module('frappe.utils.bench_helper', run_name='__main__')\n"
+        return subprocess.run([str(PYTHON), "-c", code], cwd=SITES, env=ENV, check=True)
     subprocess.run([str(PYTHON), "-m", "frappe.utils.bench_helper", "frappe", *args], cwd=SITES, env=ENV, check=True)
 
 
@@ -194,7 +220,7 @@ def start():
 
 
 def web_server():
-    code = (f"import frappe.app; from werkzeug.serving import run_simple; frappe.app._site={SITE!r}; frappe.app._sites_path='.'; "
+    code = (f"{clock()}import frappe.app; from werkzeug.serving import run_simple; frappe.app._site={SITE!r}; frappe.app._sites_path='.'; "
             f"run_simple({WEB_HOST!r}, {WEB_PORT}, frappe.app.application_with_statics(), threaded=True)")
     return [str(PYTHON), "-c", code]
 
@@ -235,7 +261,7 @@ def stop():
 
 
 def command(code):
-    script = f"import frappe\nfrappe.init({SITE!r}, sites_path='.')\nfrappe.connect()\nfrappe.set_user('Administrator')\n{code}\nfrappe.db.commit()\nfrappe.destroy()\n"
+    script = f"{clock()}import frappe\nfrappe.init({SITE!r}, sites_path='.')\nfrappe.connect()\nfrappe.set_user('Administrator')\n{code}\nfrappe.db.commit()\nfrappe.destroy()\n"
     return [str(PYTHON), "-c", script]
 
 

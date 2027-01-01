@@ -44,6 +44,8 @@ services:
       LED_WEB_HOST: 0.0.0.0
       # One password for every demo account. Change it in a .env file before the first start.
       LED_DEMO_PASSWORD: ${LED_DEMO_PASSWORD:-LedPlan@2026}
+      # Empty: the demo follows the real date. A day such as 2026-12-25, set before the first start, fixes the demo data and the site tests to that day.
+      LED_DEMO_TODAY: ${LED_DEMO_TODAY:-}
       PYTHONDONTWRITEBYTECODE: "1"
       TZ: Asia/Ho_Chi_Minh
     ports:

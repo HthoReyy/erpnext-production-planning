@@ -79,7 +79,8 @@ To choose another port or password, create a `.env` file beside `compose.yaml` *
 | Remove the demo and its data | `docker compose down -v` |
 
 The demo has a running quarter, an approved one and a draft, dated from the day the data was loaded. After a few weeks, run `demo today`,
-otherwise unfinished lots show as late.
+otherwise unfinished lots show as late. To get the same data on every start instead, put `LED_DEMO_TODAY=2026-12-25` in `.env` before the first start:
+the demo then runs as if that day had just begun, and its clock moves on from there.
 
 The Docker setup is a demo, not a production deployment: a single-process web server, no scheduler or email, no HTTPS and no backups.
 
@@ -90,11 +91,15 @@ docker compose exec app demo test engine    # algorithm tests, no site needed
 docker compose exec app demo test           # site tests on the demo site, each one rolled back
 ```
 
+Some site tests need a quarter that is well under way: finished lots, demand recorded until yesterday, a price rise in its second month.
+Because the demo data is built around the day it is loaded, those tests would pass or fail with the calendar. The CI therefore runs the demo
+with `LED_DEMO_TODAY=2026-12-25`; the tests themselves are unchanged. Set the same value in `.env` before the first start to reproduce it.
+
 | Suite | Tests | Result of the run for this repository |
 |---|---|---|
 | Algorithms, `led_planning.tests.test_engine` | 53 | **53 passed** on 2027-01-01, Python 3.14.2, outside Docker |
-| Site, `led_planning.tests.test_site` | 41 | Not run for this repository yet: the machine it was prepared on has no Docker. The GitHub Actions workflow runs it |
-| Concurrency, [tests/concurrency/](tests/concurrency) | 2 checks | Not run for this repository yet, same reason. The GitHub Actions workflow runs them |
+| Site, `led_planning.tests.test_site` | 41 | Run by GitHub Actions, in Docker, with the fixed day (see the *Actions* tab). Not run locally: the machine it was prepared on has no Docker |
+| Concurrency, [tests/concurrency/](tests/concurrency) | 2 checks | Run by GitHub Actions after the site tests, same setup |
 
 The workflow [.github/workflows/demo.yml](.github/workflows/demo.yml) builds the Docker demo on a clean machine for every push to `main`, signs in,
 opens the plans, and runs both test suites and the two concurrency checks: a late reader inside the database, and four signed-in HTTP sessions

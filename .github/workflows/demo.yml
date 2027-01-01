@@ -15,6 +15,9 @@ jobs:
     timeout-minutes: 45
     env:
       SITE: http://localhost:18511
+      # The demo data is built around the day it is loaded, and some site tests need a quarter that is well under way.
+      # A fixed day makes every run see the same data, whatever the date of the run.
+      LED_DEMO_TODAY: "2026-12-25"
     steps:
       - uses: actions/checkout@v4
       - name: Build the demo and load its data, as on a developer machine

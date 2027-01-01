@@ -1,3 +1,5 @@
 lightgbm==4.7.0
 numpy==2.5.5
 scipy==1.18.1
+# Only with LED_DEMO_TODAY: the fixed day of the demo (scripts/demo_site.py).
+freezegun==1.5.5
