@@ -1,0 +1,95 @@
+{
+ "doctype": "Workspace",
+ "name": "LED Planning",
+ "label": "LED Planning",
+ "title": "LED Planning",
+ "module": "LED Planning",
+ "app": "led_planning",
+ "public": 1,
+ "is_hidden": 0,
+ "icon": "manufacturing",
+ "content": "[{\"id\": \"h1\", \"type\": \"header\", \"data\": {\"text\": \"Planning\", \"col\": 12}}, {\"id\": \"s0\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Planning Board\", \"col\": 4}}, {\"id\": \"s1\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"All Plans\", \"col\": 4}}, {\"id\": \"s2\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Production Events\", \"col\": 4}}, {\"id\": \"h2\", \"type\": \"header\", \"data\": {\"text\": \"ERPNext Documents\", \"col\": 12}}, {\"id\": \"n0\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Purchase Order\", \"col\": 4}}, {\"id\": \"n1\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Work Order\", \"col\": 4}}, {\"id\": \"n2\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Supplier\", \"col\": 4}}, {\"id\": \"n3\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Item Price\", \"col\": 4}}, {\"id\": \"n4\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"BOM\", \"col\": 4}}, {\"id\": \"n5\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Workstation\", \"col\": 4}}]",
+ "shortcuts": [
+  {
+   "label": "Planning Board",
+   "type": "Page",
+   "link_to": "led-planner"
+  },
+  {
+   "label": "All Plans",
+   "type": "DocType",
+   "link_to": "LED Plan",
+   "doc_view": "List"
+  },
+  {
+   "label": "Production Events",
+   "type": "DocType",
+   "link_to": "LED Production Event",
+   "doc_view": "List"
+  },
+  {
+   "label": "Purchase Order",
+   "type": "DocType",
+   "link_to": "Purchase Order",
+   "doc_view": "List"
+  },
+  {
+   "label": "Work Order",
+   "type": "DocType",
+   "link_to": "Work Order",
+   "doc_view": "List"
+  },
+  {
+   "label": "Supplier",
+   "type": "DocType",
+   "link_to": "Supplier",
+   "doc_view": "List"
+  },
+  {
+   "label": "Item Price",
+   "type": "DocType",
+   "link_to": "Item Price",
+   "doc_view": "List"
+  },
+  {
+   "label": "BOM",
+   "type": "DocType",
+   "link_to": "BOM",
+   "doc_view": "List"
+  },
+  {
+   "label": "Workstation",
+   "type": "DocType",
+   "link_to": "Workstation",
+   "doc_view": "List"
+  }
+ ],
+ "links": [],
+ "charts": [],
+ "number_cards": [],
+ "roles": [
+  {
+   "role": "System Manager"
+  },
+  {
+   "role": "LED Production Planner"
+  },
+  {
+   "role": "LED Production Manager"
+  },
+  {
+   "role": "Purchase User"
+  },
+  {
+   "role": "Purchase Manager"
+  },
+  {
+   "role": "Manufacturing User"
+  },
+  {
+   "role": "Manufacturing Manager"
+  }
+ ],
+ "modified": "2026-12-21 11:00:00.000000",
+ "type": "Workspace"
+}

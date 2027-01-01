@@ -1,0 +1,517 @@
+Open Planner,Mở bảng kế hoạch
+LED Planner,Kế hoạch sản xuất LED
+Plan,Kế hoạch
+Loading plan…,Đang tải kế hoạch…
+Show More,Xem thêm
+Product,Sản phẩm
+Plan the next quarter,Lập kế hoạch cho quý tới
+"The plan answers how much you will sell each day, what to make, what to buy and from whom, and what a lot costs.","Kế hoạch cho biết mỗi ngày bán bao nhiêu, cần sản xuất gì, mua gì của ai và mỗi lô tốn bao nhiêu."
+New Plan,Kế hoạch mới
+Open Plan Document,Mở chứng từ kế hoạch
+Approve Plan,Duyệt kế hoạch
+"Approve {0}? The numbers are then fixed, and draft orders can be created.","Duyệt {0}? Sau khi duyệt, số liệu được chốt và có thể tạo đơn nháp."
+Approving…,Đang duyệt…
+The plan is approved.,Đã duyệt kế hoạch.
+Calculate Again,Tính lại
+Calculating the plan…,Đang tính kế hoạch…
+The plan is up to date.,Kế hoạch đã được tính lại.
+Planning steps,Các bước kế hoạch
+This plan has no result yet. Choose Calculate Again.,Kế hoạch chưa có kết quả. Hãy chọn Tính lại.
+Plan Name,Tên kế hoạch
+Company,Công ty
+Forecast Method,Phương pháp dự báo
+Planning Date,Ngày lập kế hoạch
+Only sales before this day are used.,Chỉ dùng số bán trước ngày này.
+Sales From,Bán từ ngày
+Sales To,Bán đến ngày
+Warehouses,Kho
+Material Warehouse,Kho nguyên vật liệu
+Work in Progress Warehouse,Kho bán thành phẩm đang làm
+Finished Goods Warehouse,Kho thành phẩm
+Create and Calculate,Tạo và tính
+Expected sales,Dự kiến bán
+{0} per day for {1} days,{0} mỗi ngày trong {1} ngày
+To produce,Cần sản xuất
+{0} lots,{0} lô
+Materials to buy,Nguyên vật liệu cần mua
+{0} suppliers,{0} nhà cung cấp
+Standard production cost,Chi phí sản xuất chuẩn
+{0} per unit,{0} mỗi sản phẩm
+Timeline,Các mốc thời gian
+Materials arrive and are inspected before production. Lots are finished and inspected before their sales week.,Vật tư về và được kiểm tra trước khi sản xuất. Mỗi lô làm xong và kiểm tra xong trước tuần bán.
+Nothing to do,Không có việc
+Order materials,Đặt mua vật tư
+Receive and inspect,Nhận và kiểm tra
+Produce,Sản xuất
+Sell,Bán
+{0} material deliveries arrive after they are needed.,{0} đợt giao vật tư về sau ngày cần.
+{0} materials have no supplier price.,{0} vật tư chưa có giá nhà cung cấp.
+{0} lots should start on or before the planning date. Plan earlier or reduce inspection days.,{0} lô phải bắt đầu đúng hoặc trước ngày lập kế hoạch. Hãy lập sớm hơn hoặc giảm số ngày kiểm tra.
+{0}: the PPC-WLS optimisation failed for {1} blocks and the daily forecast was used.,{0}: PPC-WLS không tối ưu được {1} khối ngày nên đã dùng dự báo ngày.
+Needs attention,Cần chú ý
+Every material and lot fits the plan.,Mọi vật tư và lô đều kịp kế hoạch.
+Show,Xem
+Products,Các sản phẩm
+Sales per day,Bán mỗi ngày
+Sales in the period,Bán cả kỳ
+Opening stock,Tồn đầu kỳ
+Safety stock,Tồn an toàn
+Unit standard cost,Giá thành chuẩn mỗi sản phẩm
+average of the period,trung bình cả kỳ
+Error of PPC-WLS,Sai số của PPC-WLS
+on the last 84 known days,WAPE trên 84 ngày gần nhất đã biết
+Error of Seasonal Naive,Sai số của Seasonal Naive
+Daily sales,Số bán từng ngày
+History comes from Sales Orders until {0}. Forecast method: {1}.,Lịch sử lấy từ Đơn bán hàng đến {0}. Phương pháp dự báo: {1}.
+Ordered,Đã đặt
+Forecast,Dự báo
+units,sản phẩm
+The chart leaves out the days between the last order and the start of the period.,Biểu đồ bỏ qua các ngày nằm giữa đơn cuối và đầu kỳ bán.
+On the last 84 known days {0} was closer for this product.,"Trong 84 ngày gần nhất đã biết, {0} sát thực tế hơn với sản phẩm này."
+"Orders for this product are irregular, so single days are uncertain. Use the weekly or period total.",Sản phẩm này được đặt không đều nên số từng ngày kém chắc chắn. Nên dùng tổng tuần hoặc tổng kỳ.
+Forecast by day,Dự báo từng ngày
+Date,Ngày
+How much to produce,Cần sản xuất bao nhiêu
+"Expected sales plus safety stock, less opening stock.","Dự kiến bán cộng tồn an toàn, trừ tồn đầu kỳ."
+Change Opening Stock,Sửa tồn đầu kỳ
+Opening Stock,Tồn đầu kỳ
+Leave empty to use the calculated stock.,Để trống để dùng số hệ thống tính.
+Save,Lưu
+To produce each day,Sản xuất mỗi ngày
+"Working days only, up to the last production day.","Chỉ tính ngày làm việc, đến ngày sản xuất cuối cùng."
+Projected stock,Tồn kho dự kiến
+"After each day of sales, if sales and production follow the plan.","Sau mỗi ngày bán, nếu bán và sản xuất đúng kế hoạch."
+Production lots,Lô sản xuất
+One lot per product and sales week.,Mỗi sản phẩm có một lô cho mỗi tuần bán.
+Create {0} Draft Work Orders,Tạo {0} Lệnh sản xuất nháp
+Creating Work Orders…,Đang tạo Lệnh sản xuất…
+{0} draft Work Orders were created.,Đã tạo {0} Lệnh sản xuất nháp.
+Lot,Lô
+Quantity,Số lượng
+Production,Sản xuất
+For sale from,Bán từ
+Work Order,Lệnh sản xuất
+The stock covers all sales. Nothing to produce.,Tồn kho đủ bán. Không cần sản xuất.
+Suppliers,Nhà cung cấp
+The lowest amount among suppliers that deliver in time and are on time at least {0}% of the time.,Chọn nơi có tổng tiền thấp nhất trong các nhà cung cấp giao kịp và có tỷ lệ đúng hẹn từ {0}% trở lên.
+Create Draft Purchase Orders,Tạo Đơn mua hàng nháp
+Creating Purchase Orders…,Đang tạo Đơn mua hàng…
+{0} draft Purchase Orders were created.,Đã tạo {0} Đơn mua hàng nháp.
+Orders can be created after approval.,Có thể tạo đơn sau khi duyệt.
+Supplier,Nhà cung cấp
+Deliveries,Số đợt giao
+Amount,Thành tiền
+Delivery,Giao hàng
+{0} late,{0} đợt trễ
+In time,Kịp
+Nothing to buy.,Không cần mua gì.
+Materials,Nguyên vật liệu
+Each row is one delivery. Materials arrive {0} days before production for inspection.,Mỗi dòng là một đợt giao. Vật tư về trước ngày sản xuất {0} ngày để kiểm tra.
+Material,Nguyên vật liệu
+Needed by,Cần trước
+Total need,Tổng nhu cầu
+From stock,Lấy từ tồn
+Order quantity,Số lượng đặt
+Chosen by hand,Người dùng chọn
+In stock,Đủ tồn kho
+Price,Đơn giá
+Order Date,Ngày đặt
+Receipt Date,Ngày nhận
+{0} days late,Trễ {0} ngày
+Compare,So sánh
+Suppliers of {0},Nhà cung cấp {0}
+Need {0} by {1}.,Cần {0} trước ngày {1}.
+Chosen,Đang chọn
+Lead time,Thời gian giao
+{0} days,{0} ngày
+On time,Đúng hẹn
+Assessment,Đánh giá
+Choose,Chọn
+Saving…,Đang lưu…
+The supplier was changed.,Đã đổi nhà cung cấp.
+No supplier has a valid price for this material.,Chưa nhà cung cấp nào có giá còn hiệu lực cho vật tư này.
+Lowest amount in time,Rẻ nhất mà kịp hạn
+In time and reliable,Kịp và đáng tin cậy
+"In time, but often late",Kịp nhưng hay giao trễ
+Late,Trễ
+No supplier,Chưa có nhà cung cấp
+Reading Work Orders and machine hours…,Đang đọc Lệnh sản xuất và giờ máy…
+Lots finished,Lô đã xong
+{0} units made,đã làm {0} sản phẩm
+Lots later than planned,Lô trễ so với kế hoạch
+up to {0} days,nhiều nhất {0} ngày
+on schedule,đúng tiến độ
+stock runs out from {0},hết hàng từ {0}
+stock is enough,đủ hàng bán
+Extra cost of overtime,Chi phí thêm do tăng ca
+{0} hours,{0} giờ
+Recorded events,Sự cố đã ghi
+Event,Sự cố
+Machine,Máy
+Every machine,Mọi máy
+Days,Số ngày
+Response,Phương án
+Extra cost,Chi phí thêm
+Note,Ghi chú
+Remove,Gỡ
+Remove this event? The expected finish of the lots is calculated again.,Gỡ sự cố này? Ngày xong dự kiến của các lô sẽ được tính lại.
+Calculating…,Đang tính…
+No event is recorded. Production follows the plan.,Chưa ghi sự cố nào. Sản xuất theo kế hoạch.
+Machine load by week,Tải máy theo tuần
+Used share of regular hours for all approved plans. 100% means no hours are free.,Tỷ lệ giờ làm việc thường đã dùng cho mọi kế hoạch đã duyệt. 100% là không còn giờ trống.
+No open work.,Không còn việc đang mở.
+Lots,Các lô
+Made,Đã làm
+Planned finish,Ngày xong theo kế hoạch
+Expected finish,Ngày xong dự kiến
+Status,Trạng thái
+Finished,Đã xong
+"{0} days late, still in time for sale","Trễ {0} ngày, vẫn kịp bán"
+On schedule,Đúng tiến độ
+What if a machine stops?,Nếu máy dừng thì sao?
+Enter an event to compare four responses. Nothing is saved until you apply one.,Nhập một sự cố để so sánh bốn phương án. Chưa có gì được lưu cho đến khi bạn áp dụng.
+From,Từ ngày
+Number of Days,Số ngày
+Capacity Lost (%),Công suất mất (%)
+Hours per Day,Số giờ mỗi ngày
+Overtime Available (Hours per Day),Tăng ca tối đa (giờ mỗi ngày)
+Compare Responses,So sánh phương án
+Simulating…,Đang mô phỏng…
+Find the Best Maintenance Dates,Tìm ngày bảo trì tốt nhất
+Best first days to stop {0} for {1} days,Các ngày nên bắt đầu dừng {0} trong {1} ngày
+To,Đến ngày
+Late lots,Lô trễ
+Longest delay,Trễ lâu nhất
+Use These Dates,Dùng ngày này
+The dates are in the form. Compare the responses next.,Đã điền ngày vào biểu mẫu. Tiếp theo hãy so sánh phương án.
+Recommended,Khuyên dùng
+Stock runs out,Hết hàng
+{0} units short,thiếu {0} sản phẩm
+No,Không
+Overtime,Tăng ca
+Apply,Áp dụng
+Record this event with the response “{0}”? Expected finish dates and draft Work Orders are updated.,Ghi sự cố này với phương án “{0}”? Ngày xong dự kiến và Lệnh sản xuất nháp sẽ được cập nhật.
+The response was applied.,Đã áp dụng phương án.
+Without a response these lots finish late:,"Nếu không xử lý, các lô sau xong trễ:"
+This event does not delay any lot.,Sự cố này không làm trễ lô nào.
+Delay,Trễ
+Sales,Bán hàng
+Still in time,Vẫn kịp
+Reading costs…,Đang đọc chi phí…
+Lots with recorded cost,Lô đã có chi phí thực tế
+the others show the expected cost,các lô còn lại hiển thị chi phí dự kiến
+Recorded cost,Chi phí thực tế
+standard {0},chuẩn {0}
+Difference from standard,Chênh lệch so với chuẩn
+Lots 5% or more above standard,Lô vượt chuẩn từ 5%
+Why the recorded cost differs,Vì sao chi phí thực tế khác chuẩn
+Cause,Nguyên nhân
+Difference,Chênh lệch
+Cost of each lot,Giá thành từng lô
+"The standard was fixed when the plan was calculated. Recorded cost comes from Work Orders, Job Cards and stock entries.","Giá chuẩn được chốt khi tính kế hoạch. Chi phí thực tế lấy từ Lệnh sản xuất, Thẻ công việc và phiếu kho."
+Standard per unit,Chuẩn mỗi sản phẩm
+Cost per unit,Chi phí mỗi sản phẩm
+Main cause,Nguyên nhân chính
+Source,Nguồn số liệu
+Recorded,Thực tế
+Recorded so far,Thực tế đến nay
+Expected,Dự kiến
+Details,Chi tiết
+Cost of lot {0},Giá thành lô {0}
+Standard,Chuẩn
+Standard quantity,Lượng chuẩn
+Standard price,Giá chuẩn
+Due to price,Do giá
+Due to quantity,Do lượng dùng
+Open Work Order {0},Mở Lệnh sản xuất {0}
+Overview,Tổng quan
+1. Sales Forecast,1. Dự báo bán
+2. Production,2. Sản lượng
+3. Materials and Suppliers,3. Vật tư và nhà cung cấp
+4. Production Control,4. Điều hành sản xuất
+5. Lot Cost,5. Giá thành lô
+Do nothing,Không xử lý
+Use the other machine,Dùng máy khác
+Work overtime,Tăng ca
+Other machine and overtime,Máy khác và tăng ca
+Material price,Giá vật tư
+Material quantity,Lượng vật tư
+Labour and machine time,Giờ công và giờ máy
+Q{0} {1},Quý {0}/{1}
+This product is not in the plan.,Sản phẩm này không có trong kế hoạch.
+Refresh the page. The plan was calculated again.,Hãy tải lại trang. Kế hoạch đã được tính lại.
+Approve the plan first.,Hãy duyệt kế hoạch trước.
+BOM {0} contains itself.,Định mức {0} tự chứa chính nó.
+An approved plan does not change. Cancel it and make an amended plan.,Kế hoạch đã duyệt không thay đổi. Hãy hủy và lập bản sửa đổi.
+No product has both Sales Orders in the last year and a default BOM.,Không sản phẩm nào vừa có Đơn bán hàng trong năm qua vừa có định mức mặc định.
+No Sales Order before the planning date for: {0},Chưa có Đơn bán hàng trước ngày lập kế hoạch cho: {0}
+{0} has no active default BOM.,{0} chưa có định mức mặc định đang dùng.
+Closing stock of {0},Tồn cuối kỳ của {0}
+Stock on hand,Tồn kho hiện có
+Entered,Người dùng nhập
+The BOM of {0} needs operations with a machine and a time.,Định mức của {0} cần có công đoạn kèm máy và thời gian.
+Choose the kind of event.,Hãy chọn loại sự cố.
+Enter the first and last day of the event.,Hãy nhập ngày đầu và ngày cuối của sự cố.
+Choose the machine that stops.,Hãy chọn máy bị dừng.
+Enter the lost capacity between 1 and 100 percent.,Hãy nhập công suất mất từ 1 đến 100 phần trăm.
+Enter 1 to 12 overtime hours per day.,Hãy nhập từ 1 đến 12 giờ tăng ca mỗi ngày.
+Choose a response.,Hãy chọn một phương án.
+Choose a machine of this plan and 1 to 60 days.,Hãy chọn một máy của kế hoạch này và số ngày từ 1 đến 60.
+Each product appears once in a plan.,Mỗi sản phẩm chỉ có một dòng trong kế hoạch.
+The warehouse {0} belongs to another company.,Kho {0} thuộc công ty khác.
+The sales period starts after the planning date.,Kỳ bán phải bắt đầu sau ngày lập kế hoạch.
+The sales period has 1 to 366 days.,Kỳ bán phải dài từ 1 đến 366 ngày.
+The sales period ends more than 18 months after the planning date.,Kỳ bán kết thúc quá 18 tháng sau ngày lập kế hoạch.
+Calculate the plan before approval.,Hãy tính kế hoạch trước khi duyệt.
+Plan {0} is already approved for these days. Close or cancel it first.,Kế hoạch {0} đã được duyệt cho các ngày này. Hãy đóng hoặc hủy kế hoạch đó trước.
+No supplier for: {0},Chưa có nhà cung cấp cho: {0}
+Cancel the submitted {0} first: {1},Hãy hủy {0} đã gửi trước: {1}
+LED Plan,Kế hoạch LED
+LED Plan Day,Ngày trong kế hoạch LED
+LED Plan Item,Sản phẩm trong kế hoạch LED
+LED Plan Lot,Lô trong kế hoạch LED
+LED Plan Material,Vật tư trong kế hoạch LED
+LED Production Event,Sự cố sản xuất LED
+Expected Sales,Dự kiến bán
+To Produce,Cần sản xuất
+Projected Stock,Tồn kho dự kiến
+Breakdown,Hỏng máy
+Maintenance,Bảo trì
+Staff shortage,Thiếu nhân công
+Empty means every machine.,Để trống là mọi máy.
+Active,Đang áp dụng
+Cancelled,Đã hủy
+Overtime Hours per Day,Giờ tăng ca mỗi ngày
+Capacity Lost,Công suất mất
+none,Không xử lý
+alternate,Dùng máy khác
+overtime,Tăng ca
+both,Máy khác và tăng ca
+Late Lots,Lô trễ
+Extra Cost,Chi phí thêm
+Product Name,Tên sản phẩm
+Entered by Hand,Nhập tay
+Keep this opening stock when the plan is calculated again.,Giữ tồn đầu kỳ này khi tính lại kế hoạch.
+Opening Stock From,Nguồn tồn đầu kỳ
+Safety Stock,Tồn an toàn
+Average per Day,Trung bình mỗi ngày
+Closing Stock,Tồn cuối kỳ
+BOM,Định mức (BOM)
+Blocks on Daily Forecast,Số khối dùng dự báo ngày
+Standard Material Cost,Chi phí vật tư chuẩn
+Standard Operation Cost,Chi phí công đoạn chuẩn
+Standard Unit Cost,Giá thành chuẩn mỗi sản phẩm
+Standard Detail,Chi tiết giá chuẩn
+For example Q2 2027,Ví dụ Quý 2/2027
+PPC-WLS,PPC-WLS
+Seasonal Naive,Seasonal Naive
+Closed,Đã đóng
+Draft,Nháp
+Approved,Đã duyệt
+Deleted,Đã xóa
+Result,Kết quả
+Sales History Until,Lịch sử bán đến ngày
+Purchase Amount,Tổng tiền mua
+Standard Production Cost,Chi phí sản xuất chuẩn
+Calculated On,Thời điểm tính
+Leave empty to plan every product with sales and a BOM.,Để trống để lập cho mọi sản phẩm có bán và có định mức.
+Settings,Thiết lập
+Safety Stock (Days of Sales),Tồn an toàn (số ngày bán)
+Final Inspection (Days),Kiểm tra cuối (ngày)
+Incoming Inspection (Days),Kiểm tra đầu vào (ngày)
+Overtime Premium,Phụ trội tăng ca
+Added to the hourly rate of the machine.,Cộng thêm vào đơn giá giờ máy.
+Delivery Cycle,Chu kỳ giao hàng
+Monthly,Hàng tháng
+Weekly,Hàng tuần
+Minimum On-time Delivery,Tỷ lệ đúng hẹn tối thiểu
+Suppliers below this rate are chosen only when nobody else is in time.,Nhà cung cấp dưới mức này chỉ được chọn khi không ai khác kịp.
+Production Lots,Các lô sản xuất
+Daily Plan,Kế hoạch từng ngày
+Amended From,Sửa đổi từ
+For Sale From,Bán từ
+Production Start,Bắt đầu sản xuất
+Production End,Kết thúc sản xuất
+Expected Finish,Ngày xong dự kiến
+Material Name,Tên vật tư
+UOM,Đơn vị tính
+Needed By,Cần trước
+Total Need,Tổng nhu cầu
+From Stock,Lấy từ tồn
+To Buy,Cần mua
+Chosen by Hand,Người dùng chọn
+Order Quantity,Số lượng đặt
+Standard Price,Giá chuẩn
+Days Late,Số ngày trễ
+Reason,Lý do
+Purchase Order,Đơn mua hàng
+Purchase Order Item,Dòng Đơn mua hàng
+LED Planning,Kế hoạch LED
+Item Price,Bảng giá
+Workstation,Máy
+ERPNext Documents,Chứng từ ERPNext
+On-time Delivery,Tỷ lệ giao đúng hẹn
+LED Production Planner,Nhân viên kế hoạch LED
+LED Production Manager,Quản lý sản xuất LED
+No working day was found in the 60 days before a sales week. Check the holiday list.,Không có ngày làm việc nào trong 60 ngày trước một tuần bán. Hãy kiểm tra lịch nghỉ.
+Seasonal Naive needs at least 7 days of history.,Seasonal Naive cần ít nhất 7 ngày lịch sử.
+PPC-WLS needs a longer history.,PPC-WLS cần lịch sử dài hơn.
+PPC-WLS needs 621 days of history. Use Seasonal Naive.,PPC-WLS cần 621 ngày lịch sử. Hãy dùng Seasonal Naive.
+Choose PPC-WLS or Seasonal Naive.,Hãy chọn PPC-WLS hoặc Seasonal Naive.
+Every product needs demand history for the same days.,Mọi sản phẩm cần có lịch sử nhu cầu cho cùng các ngày.
+Demand history must be finite and not negative.,Lịch sử nhu cầu phải là số hữu hạn và không âm.
+Share of past deliveries that arrived on time. LED Plan compares suppliers with it.,Tỷ lệ các lần giao đúng hẹn trước đây. Kế hoạch LED dùng số này để so sánh nhà cung cấp.
+Calculate the plan first.,Hãy tính kế hoạch trước.
+A production manager can apply a response.,Quản lý sản xuất là người áp dụng phương án.
+A response can be applied after the plan is approved.,Có thể áp dụng phương án sau khi kế hoạch được duyệt.
+Checking machine hours…,Đang kiểm tra giờ máy…
+"{0} lots finish later than planned with regular hours, up to {1} days. Compare the other machine and overtime.","{0} lô xong trễ so với kế hoạch nếu chỉ làm giờ thường, nhiều nhất {1} ngày. Hãy so sánh phương án dùng máy khác và tăng ca."
+Sun,CN
+Mon,T2
+Tue,T3
+Wed,T4
+Thu,T5
+Fri,T6
+Sat,T7
+{0} deliveries from {1} suppliers,{0} đợt giao từ {1} nhà cung cấp
+Already ordered,Đã đặt mua
+submitted Purchase Orders,các Đơn mua hàng đã gửi
+Next order,Lần đặt tiếp theo
+{0} to order on this day,Cần đặt {0} vào ngày này
+Everything is ordered.,Đã đặt đủ.
+Total of each material,Tổng cho từng vật tư
+For the whole period. Order quantities follow the packing unit.,Cho cả kỳ. Số lượng đặt làm tròn theo quy cách đóng gói.
+Planning Home,Trang chính
+Planning Board,Bảng kế hoạch
+All Plans,Danh sách kế hoạch
+Production Events,Sự cố sản xuất
+Planned deliveries,Các đợt giao
+Lots that miss their sales week,Lô lỡ tuần bán
+"{0} days late, misses its sales week","Trễ {0} ngày, lỡ tuần bán"
+Miss their sales week,Lô lỡ tuần bán
+Misses its sales week,Lỡ tuần bán
+"Recommended: the fewest lots that miss their sales week, then the shortest delay, then the lowest cost.","Khuyên dùng theo thứ tự: ít lô lỡ tuần bán nhất, trễ ngắn nhất, chi phí thấp nhất."
++{0} to restore,+{0} để bù tồn an toàn
+Average Days Between Orders,Số ngày trung bình giữa hai đơn
+"Average days between orders (ADI) {0}, variation of order size (CV²) {1}, over the last 365 days. Limits 1.32 and 0.49 (Syntetos, Boylan and Croston).","Số ngày trung bình giữa hai đơn (ADI) {0}, độ biến động của cỡ đơn (CV²) {1}, tính trên 365 ngày gần nhất. Ngưỡng 1,32 và 0,49 (Syntetos, Boylan và Croston)."
+CV² of Order Size,CV² của cỡ đơn
+Calculate,Tính
+Change Safety Stock Rule,Đổi cách tính tồn an toàn
+"Change the quantity of a draft Work Order in ERPNext, or enter the expected closing stock as the opening stock of the next plan.","Sửa số lượng của Lệnh sản xuất nháp trong ERPNext, hoặc nhập tồn cuối dự kiến làm tồn đầu kỳ của kế hoạch sau."
+Choose a safety stock method.,Hãy chọn cách tính tồn an toàn.
+Choose {0},Chọn {0}
+Closing stock: planned / now expected,Tồn cuối kỳ: theo kế hoạch / dự kiến lúc này
+Compare With Orders Received,So với đơn đã nhận
+Daily Quantities,Số lượng từng ngày
+"Day {0} of {1}, orders until {2}. Closing stock = opening + made + still to make − ordered − new forecast of the rest.","Ngày {0} trên {1}, đơn tính đến {2}. Tồn cuối = tồn đầu + đã làm + còn làm − đã đặt − dự báo mới cho phần còn lại."
+Days of sales,Số ngày bán
+Demand Pattern,Kiểu nhu cầu
+Demand pattern,Kiểu nhu cầu
+Demand pattern: {0},Kiểu nhu cầu: {0}
+Erratic,Dao động
+Error of 14-day Demand (RMSE),Sai số nhu cầu 14 ngày (RMSE)
+Expected Overtime Cost,Chi phí tăng ca dự kiến
+Forecast by week,Dự báo từng tuần
+Forecast so far,Dự báo đến nay
+Forecasting the rest of the period…,Đang dự báo phần còn lại của kỳ…
+Intermittent,Gián đoạn
+"Kept in the timeline of the plan, for example a stock count.","Được lưu trong dòng thời gian của kế hoạch, ví dụ: kết quả kiểm kê."
+Kept in the timeline of the plan.,Được lưu trong dòng thời gian của kế hoạch.
+Lost units,Hao hụt
+Lumpy,Thất thường
+Machine Hours Short,Giờ máy còn thiếu
+Made Earlier,Làm sớm
+Made earlier,Làm sớm
+Make {0} less,Làm bớt {0}
+Make {0} more,Làm thêm {0}
+"Many days have no order, and orders vary a lot in size, as for projects.","Nhiều ngày không có đơn, cỡ đơn chênh lệch lớn, như hàng theo dự án."
+Many days have no order; orders are of similar size.,Nhiều ngày không có đơn; cỡ đơn tương đối đều.
+Measured,Đo được
+No change,Không cần đổi
+No orders of this period yet.,Kỳ này chưa có đơn nào.
+On-time Source,Nguồn tỷ lệ đúng hạn
+On-time delivery is measured from Purchase Receipts of the last 365 days when a supplier has at least 10; otherwise it is the rate entered on the supplier.,"Tỷ lệ đúng hạn được đo từ phiếu nhập kho của 365 ngày gần nhất khi nhà cung cấp có ít nhất 10 lần nhận hàng; nếu không, dùng số nhập trên hồ sơ nhà cung cấp."
+"One lot per product and sales week. When a machine has too much work on a day, part of a lot is made on earlier working days.","Mỗi sản phẩm một lô cho mỗi tuần bán. Ngày nào máy quá tải thì một phần lô được làm vào các ngày làm việc trước đó."
+Opening stock of {0} is calculated again: {1}.,Tồn đầu kỳ của {0} được tính lại: {1}.
+Opening stock of {0}: {1} → {2}.,Tồn đầu kỳ của {0}: {1} → {2}.
+Ordered so far,Đã đặt đến nay
+Orders come almost every day in similar sizes.,Gần như ngày nào cũng có đơn và cỡ đơn tương đối đều.
+"Orders come almost every day, but their size varies a lot.","Gần như ngày nào cũng có đơn, nhưng cỡ đơn chênh lệch nhiều."
+"Orders received since the period began against the forecast, and a new forecast of the rest. The approved plan does not change.","Đơn đã nhận từ đầu kỳ so với dự báo, và dự báo mới cho phần còn lại. Kế hoạch đã duyệt không thay đổi."
+Overtime and added costs,Tăng ca và chi phí thêm
+Overtime of {0} was applied after the Work Order was submitted. Add it as an additional cost on the Manufacture entry.,"Tăng ca {0} được áp dụng sau khi Lệnh sản xuất đã gửi. Hãy ghi khoản này vào Chi phí thêm (Additional Costs) của phiếu sản xuất."
+Overtime {0} not recorded,Tăng ca {0} chưa được ghi
+Price Break Reached,Bậc giá đạt được
+Price List Rate,Giá niêm yết
+Production lots follow these weeks.,Các lô sản xuất theo đúng các tuần này.
+Rest: planned / new forecast,Phần còn lại: kế hoạch / dự báo mới
+Safety Stock Basis,Cơ sở tồn an toàn
+Safety Stock Method,Cách tính tồn an toàn
+"Safety stock for a service level of {0}%: z {1} × {2} (error of the demand over {3} days, measured on the last 84 known days) = {4}.","Tồn an toàn cho mức phục vụ {0}%: z {1} × {2} (sai số của nhu cầu {3} ngày, đo trên 84 ngày gần nhất đã biết) = {4}."
+Safety stock of every product,Tồn an toàn của mọi sản phẩm
+Safety stock: {0} days of average sales = {1}.,Tồn an toàn: {0} ngày bán trung bình = {1}.
+Service Level,Mức phục vụ
+Service level,Mức phục vụ
+"Service level: the stock that covers the forecast error of 14 days with this probability. Days of sales: average sales times a number of days.","Mức phục vụ: lượng tồn đủ bù sai số dự báo của 14 ngày với xác suất này. Số ngày bán: bán trung bình nhân với số ngày."
+Single days cannot be forecast for this product. Plan with the weekly and period totals below.,Không thể dự báo từng ngày cho sản phẩm này. Hãy lập kế hoạch theo tổng tuần và tổng kỳ bên dưới.
+Smooth,Đều
+Suggestion,Đề xuất
+Supplier of {0} needed by {1}: {2} → {3}.,Nhà cung cấp của {0} cần trước {1}: {2} → {3}.
+The chance that the stock covers the demand of the next 14 days. 95% is common.,Xác suất lượng tồn đủ cho nhu cầu của 14 ngày tới. Thường dùng 95%.
+This period so far,Kỳ này đến nay
+To Restore Safety Stock,Để bù tồn an toàn
+Too little history to say.,Lịch sử quá ngắn để kết luận.
+Units Made Earlier for Machine Hours,Số đơn vị làm sớm vì giờ máy
+Unknown,Chưa rõ
+Week,Tuần
+Weekly Error of PPC-WLS,Sai số theo tuần của PPC-WLS
+Weekly Error of Seasonal Naive,Sai số theo tuần của Seasonal Naive
+bought up to the break of {0},mua lên bậc {0}
+"by day; {0}% by week, last 84 known days","theo ngày; {0}% theo tuần, 84 ngày gần nhất đã biết"
+entered,nhập tay
+in lots not started: {0},ở các lô chưa bắt đầu: {0}
+"measured, {0} deliveries","đo được, {0} lần nhận hàng"
+no lot left to change; use it in the next plan,không còn lô nào để sửa; dùng số này cho kế hoạch sau
+"price break, list {0}","giá theo bậc, giá niêm yết {0}"
+{0} lacks {1} regular hours that no earlier day can take. Plan overtime or another machine.,{0} thiếu {1} giờ thường mà không ngày nào trước đó nhận được. Hãy tính tăng ca hoặc dùng máy khác.
+{0} lacks {1} regular hours.,{0} thiếu {1} giờ thường.
+{0} units are made earlier than their week because the machines are full then.,{0} đơn vị được làm sớm hơn tuần của chúng vì lúc đó máy đã kín việc.
+{0} units lost,hao hụt {0} đơn vị
+"{0} units were lost in the process. Their materials and time are the cause “Lost units”; the other causes compare with the standard of all {1} units started.","{0} đơn vị bị hao hụt trong sản xuất. Vật tư và thời gian của chúng là nguyên nhân “Hao hụt”; các nguyên nhân khác so với chuẩn của cả {1} đơn vị đã đưa vào sản xuất."
+"{0} units, machines full","{0} đơn vị, máy kín việc"
+"{0}: no measured forecast error, so the safety stock uses days of sales.","{0}: chưa đo được sai số dự báo nên tồn an toàn dùng số ngày bán."
+Fewer than 20 days with orders in the last year: too few to say.,Dưới 20 ngày có đơn trong năm qua: quá ít để kết luận.
+"On the last 84 known days {0} was closer for the demand of the next 14 days, which the order uses.","Trong 84 ngày gần nhất đã biết, {0} sát thực tế hơn với nhu cầu 14 ngày tới, là phần mà quyết định đặt hàng dùng đến."
+"demand of 14 days; by day {0}, by week {1}; last 84 known days","nhu cầu 14 ngày; theo ngày {0}, theo tuần {1}; 84 ngày gần nhất đã biết"
+{0} products with the pattern {1},{0} sản phẩm có kiểu nhu cầu {1}
+only this product has the pattern {0},chỉ sản phẩm này có kiểu nhu cầu {0}
+"Safety stock for a service level of {0}%: the demand of 14 days minus its forecast, at {1} earlier forecast dates. The {0}% quantile of this product is {2}; of the group ({3}) it is {4}.",Tồn an toàn cho mức phục vụ {0}%: lấy nhu cầu 14 ngày trừ dự báo của nó tại {1} thời điểm dự báo trước đây. Phân vị {0}% của sản phẩm này là {2}; của nhóm ({3}) là {4}.
+"Safety stock = max(0; {0} × {1} + {2} × {3}) = {4}, rounded up. The weight {0} = 12 / (12 + 24) follows equation (5) of the PPC-WLS paper.","Tồn an toàn = max(0; {0} × {1} + {2} × {3}) = {4}, làm tròn lên. Trọng số {0} = 12 / (12 + 24) theo công thức (5) của bài báo PPC-WLS."
+"The forecast was above the demand at almost every date, so it already holds a reserve.","Dự báo cao hơn nhu cầu thực ở hầu hết các thời điểm, nên bản thân dự báo đã có sẵn phần dự phòng."
+"One lot per product and sales week. When a machine has too much work on a day, part of a lot is made on earlier working days, as long as holding it ({0}% a year) costs less than overtime ({1}% more per hour).","Mỗi sản phẩm một lô cho mỗi tuần bán. Ngày nào máy quá tải thì một phần lô được làm vào các ngày làm việc trước đó, chừng nào chi phí giữ hàng ({0}%/năm) còn thấp hơn chi phí tăng ca (thêm {1}% mỗi giờ)."
+"On-time delivery joins the rate entered on the supplier, counted as 10 deliveries, with the Purchase Receipts of the last 365 days. A price break is bought only when its amount plus holding the extra units ({0}% a year) is lower.",Tỷ lệ đúng hạn gộp số nhập trên hồ sơ nhà cung cấp (tính như 10 lần giao hàng) với các phiếu nhập kho của 365 ngày gần nhất. Chỉ mua lên bậc giá khi tiền hàng cộng chi phí giữ phần mua thêm ({0}%/năm) vẫn thấp hơn.
+"{0}% entered, {1} of {2} deliveries on time","nhập tay {0}%, {1}/{2} lần giao đúng hạn"
+"entered, no delivery yet","nhập tay, chưa có lần giao nào"
+Holding Cost per Year,Chi phí lưu kho mỗi năm
+"Cost of keeping stock for a year, in % of its value: capital, storage, damage and obsolescence. A lot is made earlier for full machines, and a price break is bought, only while this costs less than overtime or the higher price.","Chi phí giữ hàng trong một năm, tính theo % giá trị: vốn, kho bãi, hư hỏng và lỗi thời. Lô chỉ được làm sớm khi máy kín việc, và chỉ mua lên bậc giá, khi chi phí này còn thấp hơn tăng ca hoặc phần giá cao hơn."
+14-day Error of PPC-WLS,Sai số 14 ngày của PPC-WLS
+14-day Error of Seasonal Naive,Sai số 14 ngày của Seasonal Naive
+"Service level: the stock that covers the error of the 14-day demand with this probability, from the errors of the product and of products with the same demand pattern (equation 5 of the PPC-WLS paper). Days of sales: average sales times a number of days.","Mức phục vụ: lượng tồn đủ bù sai số của nhu cầu 14 ngày với xác suất này, tính từ sai số của sản phẩm và của các sản phẩm cùng kiểu nhu cầu (công thức 5 của bài báo PPC-WLS). Số ngày bán: bán trung bình nhân với số ngày."
+"Overtime is at most {0} hours a day: half of a regular working day (Labour Code 2019, article 107).","Tăng ca tối đa {0} giờ mỗi ngày: một nửa ngày làm việc bình thường (Bộ luật Lao động 2019, Điều 107)."
+"At most half of a regular working day, and 40 hours a month on each machine (Labour Code 2019, article 107).","Tối đa một nửa ngày làm việc bình thường và 40 giờ mỗi tháng trên mỗi máy (Bộ luật Lao động 2019, Điều 107)."
+Every lot has a Work Order.,Mọi lô đã có Lệnh sản xuất.
+Only planners and managers can create Work Orders.,Chỉ người lập kế hoạch và quản lý tạo được Lệnh sản xuất.
+Every delivery has a Purchase Order.,Mọi lần giao đã có Đơn mua hàng.
+Only managers and buyers can create Purchase Orders.,Chỉ quản lý và người mua hàng tạo được Đơn mua hàng.
+Somebody else has just changed this plan or created its orders. Refresh the page.,Người khác vừa đổi kế hoạch này hoặc vừa tạo đơn cho nó. Hãy tải lại trang.
+Delete,Xóa
+Delete,Xóa,Button in list view actions menu
+Delete,Xóa,Button in web form
+The plan is closed. It can only be viewed.,Kế hoạch đã đóng. Chỉ xem được.
+A closed plan can only be viewed. It no longer reserves materials or machines.,Kế hoạch đã đóng chỉ xem được. Nó không còn giữ vật tư và giờ máy.
+The plan is out of date,Kế hoạch đã cũ
+"The data changed after the calculation of {0}: {1} lots and {2} material rows are different now. Choose Calculate Again, check the numbers, then approve.","Dữ liệu đã đổi sau lần tính lúc {0}: {1} lô và {2} dòng vật tư nay khác. Hãy bấm Tính lại, xem lại số liệu, rồi duyệt."
+"Plan {0} is cancelled, so {1} cannot be amended. Create the order from the amended plan.","Kế hoạch {0} đã hủy nên không sửa đổi được {1}. Hãy tạo đơn từ bản kế hoạch sửa đổi."
+"Plan {0} already has {1} in place of {2}. Delete {1} first, or keep it and do not amend {2}.","Kế hoạch {0} đã có {1} thay cho {2}. Hãy xóa {1} trước, hoặc giữ nó và không sửa đổi {2}."
+{0} draft Purchase Orders and {1} draft Work Orders of this plan will be deleted. Continue?,{0} Đơn mua hàng nháp và {1} Lệnh sản xuất nháp của kế hoạch này sẽ bị xóa. Tiếp tục?
+Replaced Orders,Các đơn đã thay

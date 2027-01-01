@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+build/
+dist/
+.venv/
+
+# Local settings and secrets
+.env
+.env.*
+
+# Docker and local runtime
+*.sql
+*.log
+
+# Editors and operating systems
+.vscode/
+.idea/
+.DS_Store
+
+# AI coding assistants
+.claude/
+.agents/
+.specify/
+AGENTS.md
+CLAUDE.md

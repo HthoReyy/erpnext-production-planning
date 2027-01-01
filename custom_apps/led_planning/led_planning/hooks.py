@@ -1,0 +1,11 @@
+app_name = "led_planning"
+app_title = "LED Planning"
+app_publisher = "LED Manufacturing"
+app_description = "Quarterly production planning for LED manufacturing"
+app_email = ""
+app_license = "MIT"
+required_apps = ["erpnext"]
+after_install = "led_planning.install.after_install"
+after_migrate = "led_planning.install.after_install"
+_links = {event: f"led_planning.services.links.{event}" for event in ("on_trash", "on_cancel", "after_insert")}
+doc_events = {"Purchase Order": _links, "Work Order": _links}
