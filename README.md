@@ -98,8 +98,8 @@ with `LED_DEMO_TODAY=2026-12-25`; the tests themselves are unchanged. Set the sa
 | Suite | Tests | Result of the run for this repository |
 |---|---|---|
 | Algorithms, `led_planning.tests.test_engine` | 53 | **53 passed** on 2027-01-01, Python 3.14.2, outside Docker |
-| Site, `led_planning.tests.test_site` | 41 | Run by GitHub Actions, in Docker, with the fixed day (see the *Actions* tab). Not run locally: the machine it was prepared on has no Docker |
-| Concurrency, [tests/concurrency/](tests/concurrency) | 2 checks | Run by GitHub Actions after the site tests, same setup |
+| Site, `led_planning.tests.test_site` | 41 | **41 passed** on GitHub Actions on 2027-01-01, in Docker with the fixed day (Frappe 16.55.2, ERPNext 16.54.0, MariaDB 11.8.10) |
+| Concurrency, [tests/concurrency/](tests/concurrency) | 2 checks | **Both passed** in the same run: no order created twice by the late reader; two people pressing together got 16 Purchase Orders and 39 Work Orders, one per need |
 
 The workflow [.github/workflows/demo.yml](.github/workflows/demo.yml) builds the Docker demo on a clean machine for every push to `main`, signs in,
 opens the plans, and runs both test suites and the two concurrency checks: a late reader inside the database, and four signed-in HTTP sessions
