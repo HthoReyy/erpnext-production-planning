@@ -1,0 +1,54 @@
+name: Demo
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  demo:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    env:
+      SITE: http://localhost:18511
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build the demo and load its data, as on a developer machine
+        run: docker compose up -d --build --wait --wait-timeout 1800
+      - name: Log of the first start
+        if: always()
+        run: docker compose logs --no-color app | tail -80
+      - name: Versions
+        run: docker compose exec -T app /home/frappe/frappe-bench/env/bin/python -c "import frappe, erpnext, sys, lightgbm; print('frappe', frappe.__version__, 'erpnext', erpnext.__version__, 'python', sys.version.split()[0], 'lightgbm', lightgbm.__version__)"
+      - name: Sign in and open the plans
+        run: |
+          curl -fsS -c jar -d 'usr=quanly@led.example' --data-urlencode 'pwd=LedPlan@2026' "$SITE/api/method/login" >/dev/null
+          curl -fsS -b jar "$SITE/api/method/led_planning.api.plans" | tee plans.json
+          test "$(jq '.message | length' plans.json)" = 3
+          curl -fsS -o /dev/null -w 'Planner page: %{http_code}\n' -b jar "$SITE/app/led-planner"
+          for plan in $(jq -r '.message[].name' plans.json); do
+            curl -fsS -b jar "$SITE/api/method/led_planning.api.view?name=$plan" | jq -c '.message | {plan: .plan.plan_name, ngay_lap: .plan.plan_date, du_bao: .plan.total_forecast, san_xuat: .plan.total_production, tien_mua: .plan.purchase_amount, so_lo: (.lots | length), don_mua: (.purchase_orders | length), lenh_san_xuat: (.work_orders | length)}'
+          done
+      - name: Algorithm tests
+        run: docker compose exec -T app demo test engine
+      - name: Site tests
+        run: docker compose exec -T app demo test
+      - name: Two people create orders at once, no duplicates
+        timeout-minutes: 4
+        run: |
+          docker compose exec -T app /home/frappe/frappe-bench/env/bin/python tests/concurrency/late_reader.py
+          python3 tests/concurrency/two_people.py "$SITE" 'LedPlan@2026'
+      - name: Restore the demo data and restart
+        run: |
+          docker compose exec -T app demo restore demo
+          docker compose restart app
+          docker compose up -d --wait --wait-timeout 120
+      - name: Reload the data for today
+        run: docker compose exec -T app demo today
+      - name: Disk usage
+        if: always()
+        run: docker system df
